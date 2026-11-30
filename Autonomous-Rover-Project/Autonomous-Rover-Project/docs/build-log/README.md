@@ -67,3 +67,9 @@ Also fixed Rocker_R's sketch, which was snapped to skeleton geometry rather than
 Created the front and back lids, which are easily removable, with screw holes at the corners. The back lid also has ventilation panels, which will allow the raspberry pi to "breathe". The mast which holds the camera (also one of the most recognisable features of the perseverance rover) is placed towards the front right corner, again with screw holes to hold it down, since it was made as a new body.
 
 ![finished rover with mast and lids](2026-11-18-finished-rover.png)
+
+# 2026-11-30 - Successfull bearing and bolt test
+
+By testing the bolt and bearing sizes against the printed part, I was able to adjust the size of fits: 5.3 mm hole passes M5; 625ZZ seats in 16.1 mm
+
+![tested bolt and bearing against 3d printed part](2026-11-30-bearing-bolt-test.png)
