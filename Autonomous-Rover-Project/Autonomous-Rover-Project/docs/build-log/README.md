@@ -72,4 +72,4 @@ Created the front and back lids, which are easily removable, with screw holes at
 
 By testing the bolt and bearing sizes against the printed part, I was able to adjust the size of fits: 5.3 mm hole passes M5; 625ZZ seats in 16.1 mm
 
-![tested bolt and bearing against 3d printed part](2026-11-30-bearing-bolt-test.png)
+![tested bolt and bearing against 3d printed part](2026-11-30-bearing-bolt-test.png = 150x150)
